@@ -19,3 +19,7 @@ Contributions to this project are welcome. If you find a bug or have a suggestio
 ## Credits
 This project was created by Kalutu Daniel.
 
+## Notes
+This project was edited in NetBeans by Dom Clarke for learning purposes.
+
+
