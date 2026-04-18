@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow Login</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="login-body">
+<main class="login-shell">
+    <section class="login-hero">
+        <div class="brand-badge">TaskFlow Workspace</div>
+        <h1>Organize work with a cleaner task command center.</h1>
+        <p>
+            Sign in to access your task dashboard, review every task in one place,
+            and manage create, update, and delete actions from dedicated sections.
+        </p>
+
+        <div class="hero-stats">
+            <article>
+                <span>Secure</span>
+                <strong>Basic auth protected</strong>
+            </article>
+            <article>
+                <span>Focused</span>
+                <strong>Separate task actions</strong>
+            </article>
+            <article>
+                <span>Fast</span>
+                <strong>Instant task refresh</strong>
+            </article>
+        </div>
+    </section>
+
+    <section class="login-card">
+        <div class="card-glow"></div>
+        <div class="login-card-content">
+            <div class="section-eyebrow">Welcome Back</div>
+            <h2>Sign in to continue</h2>
+            <p class="section-copy">Use your registered username and password to enter the task workspace.</p>
+
+            <form id="loginForm" class="form-stack">
+                <label class="input-stack">
+                    <span>Username</span>
+                    <input id="username" type="text" placeholder="Enter your username" autocomplete="username" required>
+                </label>
+
+                <label class="input-stack">
+                    <span>Password</span>
+                    <div class="password-field">
+                        <input id="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+                        <button id="togglePasswordBtn" type="button" class="password-toggle" aria-label="Show password">Show</button>
+                    </div>
+                </label>
+
+                <button id="loginBtn" type="submit" class="primary-btn wide-btn">Login to Dashboard</button>
+            </form>
+
+            <div id="loginMessage" class="inline-message" aria-live="polite"></div>
+
+            <div class="form-divider">
+                <span>New here?</span>
+            </div>
+
+            <div class="section-eyebrow">Register User</div>
+            <p class="section-copy">Create a new account here, then sign in with the same credentials.</p>
+
+            <form id="registerForm" class="form-stack compact-form">
+                <label class="input-stack">
+                    <span>Username</span>
+                    <input id="registerUsername" type="text" placeholder="Choose a username" autocomplete="username" required>
+                </label>
+
+                <label class="input-stack">
+                    <span>Password</span>
+                    <div class="password-field">
+                        <input id="registerPassword" type="password" placeholder="Create a password" autocomplete="new-password" required>
+                        <button id="toggleRegisterPasswordBtn" type="button" class="password-toggle" aria-label="Show register password">Show</button>
+                    </div>
+                </label>
+
+                <button id="registerBtn" type="submit" class="secondary-btn wide-btn">Register User</button>
+            </form>
+
+            <div id="registerMessage" class="inline-message" aria-live="polite"></div>
+        </div>
+    </section>
+</main>
+
+<script src="/login.js?v=2"></script>
+</body>
+</html>
